@@ -1,0 +1,47 @@
+RBPDF Examples
+
+| src | pdf |
+| ---------- | ---------- |
+| [Default Header and Footer](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example001_controller.rb) | [example_001.pdf](https://github.com/naitoh/rbpdf/files/2659129/example_001.pdf)|
+| [Removing Header and Footer](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example002_controller.rb) | [example_002.pdf](https://github.com/naitoh/rbpdf/files/2659150/example_002.pdf)|
+| [Custom Header and Footer](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example003_controller.rb) | [example_003.pdf](https://github.com/naitoh/rbpdf/files/2659151/example_003.pdf)|
+| [Cell stretching](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example004_controller.rb) | [example_004.pdf](https://github.com/naitoh/rbpdf/files/2659152/example_004.pdf)|
+| [Multicell](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example005_controller.rb) | [example_005.pdf](https://github.com/naitoh/rbpdf/files/2659153/example_005.pdf)|
+| [write_html and RTL support](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example006_controller.rb) | [example_006.pdf](https://github.com/naitoh/rbpdf/files/2659154/example_006.pdf)|
+| [Two independent columns with write_htmlcell()](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example007_controller.rb) | [example_007.pdf](https://github.com/naitoh/rbpdf/files/2659155/example_007.pdf)|
+| [Include external UTF-8 text file](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example008_controller.rb) | [example_008.pdf](https://github.com/naitoh/rbpdf/files/2659156/example_008.pdf)|
+| [Test Image (need rmagick)](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example009_controller.rb) | [example_009.pdf](https://github.com/naitoh/rbpdf/files/2659157/example_009.pdf)|
+| [Colored Table](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example011_controller.rb) | [example_011.pdf](https://github.com/naitoh/rbpdf/files/2659158/example_011.pdf)|
+| [Graphic Functions](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example012_controller.rb) | [example_012.pdf](https://github.com/naitoh/rbpdf/files/2659159/example_012.pdf)|
+| [Bookmarks (Table of Content)](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example015_controller.rb) | [example_015.pdf](https://github.com/naitoh/rbpdf/files/2659160/example_015.pdf)|
+| [Two independent columns with MultiCell](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example017_controller.rb) | [example_017.pdf](https://github.com/naitoh/rbpdf/files/2659161/example_017.pdf)|
+| [RTL document with Persian language](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example018_controller.rb) | [example_018.pdf](https://github.com/naitoh/rbpdf/files/2659162/example_018.pdf)|
+| [Two columns composed by MultiCell of different heights](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example020_controller.rb) | [example_020.pdf](https://github.com/naitoh/rbpdf/files/2659163/example_020.pdf)|
+| [write_html text flow](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example021_controller.rb) | [example_021.pdf](https://github.com/naitoh/rbpdf/files/2659164/example_021.pdf)|
+| [CMYK colors](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example022_controller.rb) | [example_022.pdf](https://github.com/naitoh/rbpdf/files/2659165/example_022.pdf)|
+| [Page Groups](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example023_controller.rb) | [example_023.pdf](https://github.com/naitoh/rbpdf/files/2659166/example_023.pdf)|
+| [Object Visibility](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example024_controller.rb) | [example_024.pdf](https://github.com/naitoh/rbpdf/files/2659167/example_024.pdf)|
+| [Object Transparency](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example025_controller.rb) | [example_025.pdf](https://github.com/naitoh/rbpdf/files/2659168/example_025.pdf)|
+| [Text Rendering Modes and Text Clipping](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example026_controller.rb) | [example_026.pdf](https://github.com/naitoh/rbpdf/files/2659169/example_026.pdf)|
+| [Changing page formats](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example028_controller.rb) | [example_028.pdf](https://github.com/naitoh/rbpdf/files/2659170/example_028.pdf)|
+| [Set PDF viewer display preferences.](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example029_controller.rb) | [example_029.pdf](https://github.com/naitoh/rbpdf/files/2659171/example_029.pdf)|
+| [Pie Chart](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example031_controller.rb) | [example_031.pdf](https://github.com/naitoh/rbpdf/files/2659172/example_031.pdf)|
+| [Mixed font types](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example033_controller.rb) | [example_033.pdf](https://github.com/naitoh/rbpdf/files/2659173/example_033.pdf)|
+| [Clipping (need rmagick)](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example034_controller.rb) | [example_034.pdf](https://github.com/naitoh/rbpdf/files/2659174/example_034.pdf)|
+| [Line styles with cells and multicells](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example035_controller.rb) | [example_035.pdf](https://github.com/naitoh/rbpdf/files/2659175/example_035.pdf)|
+| [Annotations](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example036_controller.rb) | [example_036.pdf](https://github.com/naitoh/rbpdf/files/2659176/example_036.pdf)|
+| [CID-0 CJK unembedded font](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example038_controller.rb) | [example_038.pdf](https://github.com/naitoh/rbpdf/files/2659177/example_038.pdf)|
+| [HTML justification](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example039_controller.rb) | [example_039.pdf](https://github.com/naitoh/rbpdf/files/2659178/example_039.pdf)|
+| [Booklet mode (double-sided pages)](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example040_controller.rb) | [example_040.pdf](https://github.com/naitoh/rbpdf/files/2659179/example_040.pdf)|
+| [Annotation - FileAttachment](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example041_controller.rb) | [example_041.pdf](https://github.com/naitoh/rbpdf/files/2659180/example_041.pdf)|
+| [Test Image with alpha channel (need rmagick)](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example042_controller.rb) | [example_042.pdf](https://github.com/naitoh/rbpdf/files/2659181/example_042.pdf)|
+| [Disk caching](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example043_controller.rb) | [example_043.pdf](https://github.com/naitoh/rbpdf/files/2659182/example_043.pdf)|
+| [Move, copy and delete pages](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example044_controller.rb) | [example_044.pdf](https://github.com/naitoh/rbpdf/files/2659183/example_044.pdf)|
+| [Bookmarks and Table of Content](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example045_controller.rb) | [example_045.pdf](https://github.com/naitoh/rbpdf/files/2659184/example_045.pdf)|
+| [Transactions](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example047_controller.rb) | [example_047.pdf](https://github.com/naitoh/rbpdf/files/2659185/example_047.pdf)|
+| [HTML tables and table headers](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example048_controller.rb) | [example_048.pdf](https://github.com/naitoh/rbpdf/files/2659186/example_048.pdf)|
+| [Display all characters available on core fonts.](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example055_controller.rb) | [example_055.pdf](https://github.com/naitoh/rbpdf/files/2659187/example_055.pdf)|
+| [Cell vertical alignments](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example057_controller.rb) | [example_057.pdf](https://github.com/naitoh/rbpdf/files/2659188/example_057.pdf)|
+| [Table Of Content using HTML templates.](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example059_controller.rb) | [example_059.pdf](https://github.com/naitoh/rbpdf/files/2659189/example_059.pdf)|
+| [Advanced page settings.](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example060_controller.rb) | [example_060.pdf](https://github.com/naitoh/rbpdf/files/2659190/example_060.pdf)|
+| [XHTML + CSS](https://github.com/naitoh/rbpdf/blob/master/example/rails/app/controllers/example061_controller.rb) | [example_061.pdf](https://github.com/naitoh/rbpdf/files/2659191/example_061.pdf)|
